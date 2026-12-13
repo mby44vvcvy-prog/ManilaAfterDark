@@ -65,7 +65,7 @@
 const suits=['♠','♥','♦','♣'],ranks=['7','8','9','10','J','Q','K','A'];
 const roster=[['Yuriy','🙂','tight'],['Tony','🧔','tight'],['GeorgeK','👨🏻','tilt'],['GeorgeP','👨🏽','loose'],['Mik','🧑','bold'],['Marc','👨🏼','cautious'],['Andy','😎','bluff'],['Spiro','🧑🏻','smart']];
 let selectedPlayer='Yuriy';
-const rankArt={1: "assets/Strip1.png", 2: "assets/Strip2.png", 3: "assets/Strip3.png", 4: "assets/Strip4.png", 5: "assets/Strip5.png"};
+const rankArt={1: "assets/Strip5.png", 2: "assets/Strip4.png", 3: "assets/Strip3.png", 4: "assets/Strip2.png", 5: "assets/Strip1.png"};
 let afterDarkRank=5, rankZoomTimer=null;
 function closeRankZoom(){clearTimeout(rankZoomTimer);rankZoomTimer=null;const overlay=$('rankZoom');if(overlay)overlay.classList.add('hidden')}
 function openRankZoom(){const overlay=$('rankZoom');if(!overlay)return;clearTimeout(rankZoomTimer);$('rankZoomImage').src=$('rankCard').src;$('rankZoomImage').alt=$('rankCard').alt;overlay.classList.remove('hidden');rankZoomTimer=setTimeout(closeRankZoom,3500)}
